@@ -1,0 +1,68 @@
+[
+  {
+    "id": "S001",
+    "name": "Emma Davis",
+    "email": "emma.davis@student.school.edu",
+    "password": "student123",
+    "class": "Class 10A",
+    "rollNo": "101",
+    "parentContact": "+1-234-567-9001",
+    "address": "123 Main St, Cityville",
+    "teacherId": "T001"
+  },
+  {
+    "id": "S002",
+    "name": "James Wilson",
+    "email": "james.wilson@student.school.edu",
+    "password": "student456",
+    "class": "Class 10A",
+    "rollNo": "102", 
+    "parentContact": "+1-234-567-9002",
+    "address": "456 Oak Ave, Cityville",
+    "teacherId": "T001"
+  },
+  {
+    "id": "S003",
+    "name": "Olivia Martinez",
+    "email": "olivia.martinez@student.school.edu",
+    "password": "student789",
+    "class": "Class 10B",
+    "rollNo": "201",
+    "parentContact": "+1-234-567-9003", 
+    "address": "789 Pine Rd, Cityville",
+    "teacherId": "T002"
+  },
+  {
+    "id": "S004",
+    "name": "Lucas Anderson",
+    "email": "lucas.anderson@student.school.edu",
+    "password": "student101",
+    "class": "Class 10B", 
+    "rollNo": "202",
+    "parentContact": "+1-234-567-9004",
+    "address": "321 Elm St, Cityville",
+    "teacherId": "T002"
+  },
+  {
+    "id": "S005",
+    "name": "Sophia Garcia",
+    "email": "sophia.garcia@student.school.edu",
+    "password": "student202",
+    "class": "Class 9A",
+    "rollNo": "301",
+    "parentContact": "+1-234-567-9005",
+    "address": "654 Maple Dr, Cityville", 
+    "teacherId": "T003"
+  },
+  {
+    "id": "S006",
+    "name": "Ethan Thomas",
+    "email": "ethan.thomas@student.school.edu",
+    "password": "student303",
+    "class": "Class 9A",
+    "rollNo": "302",
+    "parentContact": "+1-234-567-9006",
+    "address": "987 Cedar Ln, Cityville",
+    "teacherId": "T003"
+  }
+]

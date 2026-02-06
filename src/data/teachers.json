@@ -1,0 +1,29 @@
+[
+  {
+    "id": "T001",
+    "name": "John Smith",
+    "email": "john.smith@school.edu",
+    "password": "teacher123",
+    "subject": "Mathematics",
+    "class": "Class 10A",
+    "phone": "+1-234-567-8901"
+  },
+  {
+    "id": "T002", 
+    "name": "Sarah Johnson",
+    "email": "sarah.johnson@school.edu",
+    "password": "teacher456",
+    "subject": "English Literature",
+    "class": "Class 10B",
+    "phone": "+1-234-567-8902"
+  },
+  {
+    "id": "T003",
+    "name": "Michael Brown",
+    "email": "michael.brown@school.edu", 
+    "password": "teacher789",
+    "subject": "Science",
+    "class": "Class 9A",
+    "phone": "+1-234-567-8903"
+  }
+]

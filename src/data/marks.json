@@ -1,0 +1,114 @@
+[
+  {
+    "id": "M001",
+    "studentId": "S001",
+    "subject": "Mathematics",
+    "marks": [
+      {"exam": "Mid-term", "score": 85, "maxScore": 100, "date": "2026-01-15"},
+      {"exam": "Final", "score": 92, "maxScore": 100, "date": "2026-01-30"},
+      {"exam": "Quiz 1", "score": 18, "maxScore": 20, "date": "2026-01-08"}
+    ],
+    "totalMarks": 195,
+    "totalMaxMarks": 220,
+    "percentage": 88.6,
+    "grade": "A"
+  },
+  {
+    "id": "M002", 
+    "studentId": "S001",
+    "subject": "English Literature",
+    "marks": [
+      {"exam": "Mid-term", "score": 78, "maxScore": 100, "date": "2026-01-15"},
+      {"exam": "Final", "score": 84, "maxScore": 100, "date": "2026-01-30"},
+      {"exam": "Essay", "score": 16, "maxScore": 20, "date": "2026-01-10"}
+    ],
+    "totalMarks": 178,
+    "totalMaxMarks": 220,
+    "percentage": 80.9,
+    "grade": "B+"
+  },
+  {
+    "id": "M003",
+    "studentId": "S002", 
+    "subject": "Mathematics",
+    "marks": [
+      {"exam": "Mid-term", "score": 72, "maxScore": 100, "date": "2026-01-15"},
+      {"exam": "Final", "score": 79, "maxScore": 100, "date": "2026-01-30"},
+      {"exam": "Quiz 1", "score": 15, "maxScore": 20, "date": "2026-01-08"}
+    ],
+    "totalMarks": 166,
+    "totalMaxMarks": 220,
+    "percentage": 75.5,
+    "grade": "B"
+  },
+  {
+    "id": "M004",
+    "studentId": "S002",
+    "subject": "English Literature", 
+    "marks": [
+      {"exam": "Mid-term", "score": 81, "maxScore": 100, "date": "2026-01-15"},
+      {"exam": "Final", "score": 87, "maxScore": 100, "date": "2026-01-30"},
+      {"exam": "Essay", "score": 18, "maxScore": 20, "date": "2026-01-10"}
+    ],
+    "totalMarks": 186,
+    "totalMaxMarks": 220,
+    "percentage": 84.5,
+    "grade": "A-"
+  },
+  {
+    "id": "M005",
+    "studentId": "S003",
+    "subject": "English Literature",
+    "marks": [
+      {"exam": "Mid-term", "score": 88, "maxScore": 100, "date": "2026-01-15"},
+      {"exam": "Final", "score": 91, "maxScore": 100, "date": "2026-01-30"}, 
+      {"exam": "Essay", "score": 19, "maxScore": 20, "date": "2026-01-10"}
+    ],
+    "totalMarks": 198,
+    "totalMaxMarks": 220,
+    "percentage": 90.0,
+    "grade": "A"
+  },
+  {
+    "id": "M006",
+    "studentId": "S004",
+    "subject": "English Literature",
+    "marks": [
+      {"exam": "Mid-term", "score": 75, "maxScore": 100, "date": "2026-01-15"},
+      {"exam": "Final", "score": 82, "maxScore": 100, "date": "2026-01-30"},
+      {"exam": "Essay", "score": 17, "maxScore": 20, "date": "2026-01-10"}
+    ],
+    "totalMarks": 174,
+    "totalMaxMarks": 220,
+    "percentage": 79.1,
+    "grade": "B+"
+  },
+  {
+    "id": "M007",
+    "studentId": "S005",
+    "subject": "Science",
+    "marks": [
+      {"exam": "Mid-term", "score": 79, "maxScore": 100, "date": "2026-01-15"},
+      {"exam": "Final", "score": 85, "maxScore": 100, "date": "2026-01-30"},
+      {"exam": "Lab Test", "score": 17, "maxScore": 20, "date": "2026-01-12"}
+    ],
+    "totalMarks": 181,
+    "totalMaxMarks": 220,
+    "percentage": 82.3,
+    "grade": "B+"
+  },
+  {
+    "id": "M008",
+    "studentId": "S006",
+    "subject": "Science",
+    "marks": [
+      {"exam": "Mid-term", "score": 83, "maxScore": 100, "date": "2026-01-15"}, 
+      {"exam": "Final", "score": 89, "maxScore": 100, "date": "2026-01-30"},
+      {"exam": "Lab Test", "score": 19, "maxScore": 20, "date": "2026-01-12"}
+    ],
+    "totalMarks": 191,
+    "totalMaxMarks": 220,
+    "percentage": 86.8,
+    "grade": "A-"
+  }
+]
